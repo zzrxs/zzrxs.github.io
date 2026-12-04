@@ -1,7 +1,7 @@
 ---
 title: Signals and Systems Chapter-5
-date: 2026-11-25 15:52:42
-updated: 2026-11-25
+date: 2026-11-28 15:52:42
+updated: 2026-11-28
 math: true
 categories:
   - Signals and Systems
