@@ -1,5 +1,5 @@
 ---
-title: 数值分析（五）：非线性方程求根
+title: Root-finding of Nonlinear Equations
 date: 2026-12-02 15:56:07
 updated: 2026-12-02
 math: true
