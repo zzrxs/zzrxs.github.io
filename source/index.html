@@ -11,6 +11,17 @@ layout: false
   <title>Zerui Zhao — Academic Homepage</title>
   <link rel="icon" href="/img/avatar.jpg">
   <link rel="stylesheet" href="/css/resume.css">
+  <link rel="stylesheet" href="/css/custom.css">
+  <script>
+    try {
+      if (sessionStorage.getItem('blog-unlocked-v1') !== 'true') {
+        document.documentElement.classList.add('blog-is-locked');
+      }
+    } catch {
+      document.documentElement.classList.add('blog-is-locked');
+    }
+  </script>
+  <script src="/js/blog-lock.js?v=20261018-3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
