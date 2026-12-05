@@ -202,6 +202,10 @@ main > section:first-child { padding-top: 4px; }
 .award-row time { color: var(--blue); font-weight: 700; }
 .award-row strong { display: block; padding-right: 90px; color: var(--ink); }
 .award-row span { display: block; margin-top: 3px; color: var(--muted); font-size: 0.86rem; }
+/* Keep award names as plain text; only the adjacent Link label is clickable. */
+.award-title-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.award-title-line strong { padding-right: 0; }
+.award-link { font-size: 0.82rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
 .writing-list { border-top: 1px solid var(--line); }
 .writing-list a { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 24px; align-items: center; min-height: 72px; padding: 12px 0; border-bottom: 1px solid var(--line); }
